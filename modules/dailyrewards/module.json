@@ -2,10 +2,11 @@
   "name": "DailyRewards",
   "slug": "dailyrewards",
   "type": "third-party",
-  "state": "planned",
+  "state": "blocked",
   "installed_on_folia": false,
   "source": "pending official source verification",
   "target": "Folia 1.21.11",
   "build_proves_folia_safety": false,
-  "notes": "Folia support not declared"
+  "notes": "Private experimental binary archive only; source is not stored as a complete reproducible tree and attribution/redistribution rights are not verified. Target Folia 1.21.11 / Java 25. Build: DailyRewards-2.4.1-CyoriaFolia.jar; tag: v2.4.1-cyoriafolia.1; SHA-256: 46c76735a8670b1f3595e7686a37ae2e3d1f057fb1ced437299aab38a2a79325. Compiled patch includes JoinNotificationListener/RewardsLite changes; startup smoke only. Do not publish or rebuild/distribute until source and license review is complete.",
+  "catalog_display": "[Private archive status](https://github.com/CyoriaSMP-Team/DailyRewards-Folia/blob/main/FOLIA_PORT_STATUS.md)"
 }

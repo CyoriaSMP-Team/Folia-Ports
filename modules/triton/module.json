@@ -1,0 +1,12 @@
+{
+  "name": "Triton",
+  "slug": "triton",
+  "type": "third-party",
+  "state": "blocked",
+  "installed_on_folia": false,
+  "source": "pending official source verification",
+  "target": "Folia 1.21.11 / Java 25",
+  "build_proves_folia_safety": false,
+  "notes": "Private experimental binary archive only; source is not stored as a complete reproducible tree and original redistribution rights/patch source are not independently verified. Build: Triton-4.2.0-Folia.jar; tag: v4.2.0-cyoriafolia.1; SHA-256: cca21420c8cec221af6034be77770e2c01d7fe1a4a3159425ffbb823713c43ac. The status record says the Folia deployment was used for multilingual support, but multi-region behavior is not fully tested. Do not publish or rebuild/distribute until source and license review is complete.",
+  "catalog_display": "[Private archive status](https://github.com/CyoriaSMP-Team/Triton-Folia/blob/main/FOLIA_PORT_STATUS.md)"
+}

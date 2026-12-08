@@ -73,7 +73,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | VoidGen | third-party | active | Yes | pending official source verification |
 | VotifierPlus | third-party | active | Yes | pending official source verification |
 | VotingPlugin | third-party | active | Yes | pending official source verification |
-| WorldEdit | upstream-fork | experimental | Yes | [Release](https://github.com/CyoriaSMP-Team/WorldEdit-Folia/releases/tag/v7.4.7-folia.1) |
+| WorldEdit | upstream-fork | replaced | Yes | [Official upstream 7.4.x](https://github.com/EngineHub/WorldEdit/tree/version/7.4.x) · [Historical Cyoria prerelease](https://github.com/CyoriaSMP-Team/WorldEdit-Folia/releases/tag/v7.4.7-folia.1) |
 | WorldGuard | upstream-fork | experimental | Yes | [Release](https://github.com/CyoriaSMP-Team/WorldGuard-Folia/releases/tag/v7.0.17-folia.1) |
 | zAuctionHouse | third-party | active | Yes | pending official source verification |
 | zMenu | third-party | active | Yes | pending official source verification |
@@ -119,7 +119,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | VirtualStorage | third-party | planned | No | pending official source verification |
 | WorldGuardExtraFlags | third-party | planned | No | pending official source verification |
 
-**Tracked modules: 114. Plugin JARs present: 73. Experimental/blocked: 16.**
+**Tracked modules: 114. Plugin JARs present: 73. Experimental/blocked: 15.**
 
 ### Rules
 - Prefer verified official Folia releases and retain original license/credits.

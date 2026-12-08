@@ -2,10 +2,11 @@
   "name": "DecentHolograms",
   "slug": "decentholograms",
   "type": "upstream-fork",
-  "state": "experimental",
+  "state": "replaced",
   "installed_on_folia": false,
   "source": "https://github.com/CyoriaSMP-Team/DecentHolograms-Folia",
-  "target": "Folia 1.21.11",
+  "target": "Official Paper + Folia upstream; plugin descriptor declares Folia support (api-version 1.13)",
   "build_proves_folia_safety": false,
-  "notes": "Partial region/player viewer scheduling patch, CI compiled; plugin has further ownership gaps, not installed."
+  "notes": "CyoriaSMP-Team/DecentHolograms-Folia is de-scoped from active source-port maintenance on 2026-12-08. Official DecentSoftware-eu/DecentHolograms main plugin.yml declares folia-supported: true and api-version 1.13. GitHub compare of the fork main HEAD 67344b08cdb2eb0202019aa926654f42507fe65f against upstream main HEAD 207adefda4013ccc6190402e623d0562d2a0e38f shows 11 fork-only commits, all limited to GitHub workflow files; no plugin source files differ. The current fork has no installed plugin JAR on the recorded server. Keep the repo and outstanding focused compatibility PRs (including #4) for audit/upstream contribution; do not delete history.",
+  "catalog_display": "[Official upstream main](https://github.com/DecentSoftware-eu/DecentHolograms) · [Historical Cyoria port](https://github.com/CyoriaSMP-Team/DecentHolograms-Folia)"
 }

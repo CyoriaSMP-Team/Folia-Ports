@@ -35,7 +35,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | InteractiveChat | third-party | blocked | Yes | pending official source verification |
 | InteractiveChatDiscordSrvAddon | third-party | active | Yes | Local Cyoria CMI fork; `ImageDirectory` moved to `plugins/InteractiveChatDiscordSrvAddon/cyoria-images` (outside the wiped `cache/`) 2026-11-24 |
 | ItemEdit | third-party | active | Yes | pending official source verification |
-| ItemTag | official-folia | active | Yes | [Release](https://modrinth.com/plugin/itemtag/version/4.0.1) |
+| ItemTag | official-folia | active | Yes | [Code](https://modrinth.com/plugin/itemtag/version/4.0.1) |
 | Kalo | third-party | active | Yes | pending official source verification |
 | LuckPerms | third-party | active | Yes | pending official source verification |
 | MiniMOTD | third-party | active | Yes | pending official source verification |

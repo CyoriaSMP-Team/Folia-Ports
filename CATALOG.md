@@ -63,7 +63,6 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | SmartSpawner | third-party | active | Yes | pending official source verification |
 | Sonar | third-party | active | Yes | pending official source verification |
 | TAB | third-party | active | Yes | pending official source verification |
-| Triton | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/Triton-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | Vault | third-party | active | Yes | pending official source verification |
 | ViaAprilFools | third-party | active | Yes | pending official source verification |
 | ViaBackwards | third-party | active | Yes | pending official source verification |
@@ -117,6 +116,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | skript-worldguard | third-party | planned | No | pending official source verification |
 | skript-yaml | third-party | planned | No | pending official source verification |
 | Themis | third-party | planned | No | pending official source verification |
+| Triton | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/Triton-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | VirtualStorage | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/VirtualStorage-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | WorldGuardExtraFlags | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/WorldGuardExtraFlagsPlus-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 

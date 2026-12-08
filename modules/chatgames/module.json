@@ -1,11 +1,12 @@
 {
   "name": "ChatGames",
   "slug": "chatgames",
-  "type": "third-party",
-  "state": "planned",
+  "type": "official-folia",
+  "state": "replaced",
   "installed_on_folia": false,
-  "source": "pending official source verification",
-  "target": "Folia 1.21.11",
+  "source": "https://github.com/RareHyperIonYT/ChatGames/tree/master/folia",
+  "target": "Paper + Folia 1.21+ (official Folia module; api-version 1.21)",
   "build_proves_folia_safety": false,
-  "notes": "Folia support not declared"
+  "notes": "CyoriaSMP-Team/ChatGames-Folia is de-scoped from active port maintenance on 2026-12-08. Official parent RareHyperIonYT/ChatGames already contains a `folia` subproject with a paper-plugin.yml declaring api-version 1.21 and folia-supported: true. Compare of official master HEAD ac8aa1e4fa01305e87c327a461cde9487bd505d5 to Cyoria branch cyoria/folia-1.21.11 HEAD dcfcf202716d85447e26e8f71b4692cec7504a43 shows the only fork-only file is FOLIA_PORT_STATUS.md; there is no plugin source delta. No JAR is recorded as installed. Preserve the fork and its status document for audit; do not delete repository history.",
+  "catalog_display": "[Official upstream Folia module](https://github.com/RareHyperIonYT/ChatGames/tree/master/folia) · [Historical Cyoria fork](https://github.com/CyoriaSMP-Team/ChatGames-Folia)"
 }

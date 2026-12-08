@@ -4,6 +4,12 @@ Current target: Minecraft 1.21.11, Folia build 14, Java 25.
 
 CyoriaSMP has switched engine. Unsupported historical plugin JARs and their configuration data are retained in a backup or quarantine outside the plugin loading path. This is a staged feature migration, not full plugin parity.
 
+
+## 2026-12-08 upstream de-scope
+
+- **LagFixer-Folia:** de-scoped `CyoriaSMP-Team/LagFixer-Folia` from active maintenance. GitHub identifies `lajczik/lagfixer-folia` as its direct parent/source, and both repositories' `main` HEAD were exactly `f0f356c91cbf262f1fd025ac7b3527a836e3db84` (no downstream commit delta). The official Folia repository README declares Folia 1.20–26.3 on Java 21; its official companion Paper repository declares Bukkit/Spigot/Paper/hybrid Forge 1.13.2–26.3 on Java 21+. Preserve the Cyoria fork and its history for audit; do not delete it. Links: [official Folia](https://github.com/lajczik/lagfixer-folia), [official Paper](https://github.com/lajczik/lagfixer).
+
+
 ## 2026-11-24 live remediation
 
 - **ItemTag:** ItemEdit 4.0.0 broke the 3.7.7 Folia fork: `APlugin.log` uses MiniMessage and rejects the legacy `§c` code in the inherited error path, so ItemTag 3.7.7 fails during `onEnable` and the original exception is masked. Replaced with official **ItemTag 4.0.1** (Folia loader, built against ItemEdit 4.0.0). Live startup: `ItemTag v4.0.1 ... # Enabled (took 41 ms)`; 0 ItemTag enable errors. New JAR SHA-256 `8582f9718366ac0b8301cfdd64802c43bf11252c4bb34912f6e3841ebe7bb01e`; old 3.7.7 JAR SHA-256 `00c2448cf356afa810c901980c4202dd051e157f1eb2f8150b4d5bfc40a429e9` retained at `plugins/.plugin-rollback/itemtag-3.7.7-20261124/`. The `ItemTag-Folia` fork is superseded and must not be deployed on ItemEdit 4.x.

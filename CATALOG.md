@@ -63,6 +63,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | SmartSpawner | third-party | active | Yes | pending official source verification |
 | Sonar | third-party | active | Yes | pending official source verification |
 | TAB | third-party | active | Yes | pending official source verification |
+| Triton | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/Triton-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | Vault | third-party | active | Yes | pending official source verification |
 | ViaAprilFools | third-party | active | Yes | pending official source verification |
 | ViaBackwards | third-party | active | Yes | pending official source verification |
@@ -86,28 +87,28 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | CyoriaCycRuntime | custom-public | planned | No | pending official source verification |
 | CyoriaStatusEmbed | custom-public | planned | No | pending official source verification |
 | CyoriaTPA | custom-public | planned | No | pending official source verification |
-| DailyRewards | third-party | planned | No | pending official source verification |
+| DailyRewards | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/DailyRewards-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | DecentHolograms | upstream-fork | replaced | No | [Official upstream main](https://github.com/DecentSoftware-eu/DecentHolograms) · [Historical Cyoria port](https://github.com/CyoriaSMP-Team/DecentHolograms-Folia) |
 | DeluxeMenus | upstream-fork | experimental | No | [Code](https://github.com/CyoriaSMP-Team/DeluxeMenus-Folia) |
-| DeluxeTags | third-party | planned | No | pending official source verification |
+| DeluxeTags | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/DeluxeTags-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | DiSky | third-party | planned | No | pending official source verification |
 | ExcellentCrates | third-party | planned | No | pending official source verification |
 | ExcellentEconomy | third-party | planned | No | pending official source verification |
 | ExcellentEnchants | third-party | planned | No | pending official source verification |
 | FarmProtect | third-party | planned | No | pending official source verification |
 | FastAsyncWorldEdit | upstream-fork | experimental | No | [Code](https://github.com/CyoriaSMP-Team/FAWE-Folia) |
-| FlareTokens | third-party | planned | No | pending official source verification |
+| FlareTokens | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/FlareTokens-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | Floodgate-Skript | third-party | planned | No | pending official source verification |
-| FreeCoinFlip | third-party | planned | No | pending official source verification |
+| FreeCoinFlip | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/Coinflips-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | LagFixer | official-folia | replaced | No | [Official Folia](https://github.com/lajczik/lagfixer-folia) · [Official Paper](https://github.com/lajczik/lagfixer) |
-| MimiVouchers | third-party | planned | No | pending official source verification |
+| MimiVouchers | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/MimiVouchers-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | P2PSmokeTest | custom-public | planned | No | pending official source verification |
 | PetKuEngSus | upstream-fork | experimental | No | [Code](https://github.com/CyoriaSMP-Team/PetKuEngSus/tree/folia/1.21.11) |
-| PhatLoots | third-party | planned | No | pending official source verification |
+| PhatLoots | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/PhatLoots-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | ProtectionStonesMenu | third-party | planned | No | pending official source verification |
 | ProtocolLib2PacketEvents | upstream-fork | planned | No | [Code](https://github.com/CyoriaSMP-Team/ProtocolLib2PacketEvents) |
 | RedeemDialog | third-party | planned | No | pending official source verification |
-| rerollex | third-party | planned | No | pending official source verification |
+| rerollex | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/rerollex-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 | SkBee | third-party | planned | No | pending official source verification |
 | SkBriggy | third-party | planned | No | pending official source verification |
 | Skript | upstream-fork | experimental | No | [Code](https://github.com/CyoriaSMP-Team/Skript-Folia) |
@@ -116,10 +117,10 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | skript-worldguard | third-party | planned | No | pending official source verification |
 | skript-yaml | third-party | planned | No | pending official source verification |
 | Themis | third-party | planned | No | pending official source verification |
-| VirtualStorage | third-party | planned | No | pending official source verification |
-| WorldGuardExtraFlags | third-party | planned | No | pending official source verification |
+| VirtualStorage | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/VirtualStorage-Folia/blob/main/FOLIA_PORT_STATUS.md) |
+| WorldGuardExtraFlags | third-party | blocked | No | [Private archive status](https://github.com/CyoriaSMP-Team/WorldGuardExtraFlagsPlus-Folia/blob/main/FOLIA_PORT_STATUS.md) |
 
-**Tracked modules: 114. Plugin JARs present: 73. Experimental/blocked: 14.**
+**Tracked modules: 115. Plugin JARs present: 73. Experimental/blocked: 24.**
 
 ### Rules
 - Prefer verified official Folia releases and retain original license/credits.

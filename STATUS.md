@@ -20,6 +20,22 @@ CyoriaSMP has switched engine. Unsupported historical plugin JARs and their conf
 - **MoreFoWorld-Folia — keep 1.21.11 branch active:** parent `Folia-Inquisitors/MoreFoWorld` declares `folia-supported: true`, but its current `master` build targets Folia 26.3 and Java 25. The Cyoria catalog's tested release is for Folia 1.21.11; the currently checked official branch is not a same-version replacement. Keep the 1.21.11 compatibility fork until an official artifact for that target is verified.
 
 
+## 2026-12-08 private binary archives — BLOCKED
+
+The following repositories are inventory-only private binary archives, not reproducible source ports. Their `FOLIA_PORT_STATUS.md` records explicitly state that a complete source tree is not archived and source attribution/redistribution rights are not verified. They are marked BLOCKED in `modules/*/module.json`; do not publish, rebuild, redistribute, or claim verified Folia safety until source and license review is complete.
+
+- [DailyRewards-Folia](https://github.com/CyoriaSMP-Team/DailyRewards-Folia) — `DailyRewards-2.4.1-CyoriaFolia.jar`, tag `v2.4.1-cyoriafolia.1`, startup smoke only.
+- [FlareTokens-Folia](https://github.com/CyoriaSMP-Team/FlareTokens-Folia) — `FlareTokens-CyoriaFolia-1.jar`, tag `v3.1.5-cyoriafolia.1`, status record says previously used in production; no reproducible source tree.
+- [PhatLoots-Folia](https://github.com/CyoriaSMP-Team/PhatLoots-Folia) — `PhatLoots-5.6.7-CyoriaFolia.jar`, tag `v5.6.7-cyoriafolia.1`, startup only; multi-region loot flow unverified.
+- [DeluxeTags-Folia](https://github.com/CyoriaSMP-Team/DeluxeTags-Folia) — `DeluxeTags-1.10.1-CyoriaFolia.jar`, tag `v1.10.1-cyoriafolia.1`, tag GUI and permissions unverified.
+- [WorldGuardExtraFlagsPlus-Folia](https://github.com/CyoriaSMP-Team/WorldGuardExtraFlagsPlus-Folia) — `worldguard-extraflagsplus-4.4.6.jar`, tag `v4.4.6-cyoriafolia.1`, startup only; flag behavior across regions unverified.
+- [Triton-Folia](https://github.com/CyoriaSMP-Team/Triton-Folia) — `Triton-4.2.0-Folia.jar`, tag `v4.2.0-cyoriafolia.1`, multilingual deployment noted; multi-region behavior unverified.
+- [Coinflips-Folia](https://github.com/CyoriaSMP-Team/Coinflips-Folia) — `CoinFlips-6.1.4-CyoriaFolia.jar`, tag `v6.1.4-cyoriafolia.1`, static payout/tax parity and startup only; two-player wager flow unverified.
+- [MimiVouchers-Folia](https://github.com/CyoriaSMP-Team/MimiVouchers-Folia) — `MimiVouchers-1.0.0-CyoriaFolia.jar`, tag `v1.0.0-cyoriafolia.1`, live multi-region voucher behavior unverified.
+- [VirtualStorage-Folia](https://github.com/CyoriaSMP-Team/VirtualStorage-Folia) — `VirtualStorage-1.0.0-cyc-folia.jar`, tag `v1.0.0-cyoriafolia.1`, storage/chunk lifecycle unverified.
+- [rerollex-Folia](https://github.com/CyoriaSMP-Team/rerollex-Folia) — `rerollex-1.0.0-cyc-folia.jar`, tag `v1.0.0-cyoriafolia.1`, GUI/reroll lifecycle unverified.
+
+
 ## 2026-11-24 live remediation
 
 - **ItemTag:** ItemEdit 4.0.0 broke the 3.7.7 Folia fork: `APlugin.log` uses MiniMessage and rejects the legacy `§c` code in the inherited error path, so ItemTag 3.7.7 fails during `onEnable` and the original exception is masked. Replaced with official **ItemTag 4.0.1** (Folia loader, built against ItemEdit 4.0.0). Live startup: `ItemTag v4.0.1 ... # Enabled (took 41 ms)`; 0 ItemTag enable errors. New JAR SHA-256 `8582f9718366ac0b8301cfdd64802c43bf11252c4bb34912f6e3841ebe7bb01e`; old 3.7.7 JAR SHA-256 `00c2448cf356afa810c901980c4202dd051e157f1eb2f8150b4d5bfc40a429e9` retained at `plugins/.plugin-rollback/itemtag-3.7.7-20261124/`. The `ItemTag-Folia` fork is superseded and must not be deployed on ItemEdit 4.x.

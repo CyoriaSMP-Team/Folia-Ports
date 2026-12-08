@@ -2,10 +2,11 @@
   "name": "MimiVouchers",
   "slug": "mimivouchers",
   "type": "third-party",
-  "state": "planned",
+  "state": "blocked",
   "installed_on_folia": false,
   "source": "pending official source verification",
   "target": "Folia 1.21.11",
   "build_proves_folia_safety": false,
-  "notes": "Folia support not declared"
+  "notes": "Private experimental binary archive only; source is not stored as a complete reproducible tree and attribution/redistribution rights are not verified. Target Folia 1.21.11 / Java 25. Build: MimiVouchers-1.0.0-CyoriaFolia.jar; tag: v1.0.0-cyoriafolia.1; SHA-256: 7ef90402014a4e4ca62d487e6a9a4f047ffbd9619a37ef220c1565864fe208be. Version advertises Folia support; live multi-region voucher behavior remains untested. Do not publish or rebuild/distribute until source and license review is complete.",
+  "catalog_display": "[Private archive status](https://github.com/CyoriaSMP-Team/MimiVouchers-Folia/blob/main/FOLIA_PORT_STATUS.md)"
 }

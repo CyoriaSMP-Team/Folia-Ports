@@ -4,8 +4,9 @@
   "type": "official-folia",
   "state": "active",
   "installed_on_folia": true,
-  "source": "https://github.com/CyoriaSMP-Team/ProtocolLib-Folia/tree/folia/1.21.11",
-  "target": "Folia 1.21.11",
+  "source": "https://github.com/dmulloy2/ProtocolLib/tree/master/spigot",
+  "target": "Folia 1.21.11 via official ProtocolLib-Spigot build 5.5.0-SNAPSHOT",
   "build_proves_folia_safety": false,
-  "notes": "Actual installed binary is official dmulloy2 ProtocolLib-Spigot.jar dev-build 5.5.0-SNAPSHOT, not repackaged fork. Runtime loading verified with FastLoginPlus/AuthMe. Official Paper plugin asset targets API 26.2, incompatible with Folia 1.21.11."
+  "notes": "The active Folia installation uses the official dmulloy2 ProtocolLib-Spigot.jar dev-build 5.5.0-SNAPSHOT, not a repackaged Cyoria fork. The official Spigot descriptor has api-version 1.13 and folia-supported: true; runtime loading was verified with FastLoginPlus/AuthMe. The separate official Paper plugin descriptor targets API 26.3 and is not the artifact installed for Folia 1.21.11. GitHub compare of CyoriaSMP-Team/ProtocolLib-Folia main against dmulloy2/ProtocolLib master shows its only fork-only commit adds a workflow file; no plugin source delta. De-scope the Cyoria fork from active maintenance, preserve its history for audit, and keep the official installed plugin active.",
+  "catalog_display": "[Official ProtocolLib Spigot source](https://github.com/dmulloy2/ProtocolLib/tree/master/spigot) · [Historical Cyoria fork](https://github.com/CyoriaSMP-Team/ProtocolLib-Folia/tree/folia/1.21.11)"
 }

@@ -99,7 +99,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | FlareTokens | third-party | planned | No | pending official source verification |
 | Floodgate-Skript | third-party | planned | No | pending official source verification |
 | FreeCoinFlip | third-party | planned | No | pending official source verification |
-| LagFixer | third-party | planned | No | pending official source verification |
+| LagFixer | official-folia | replaced | No | [Official Folia](https://github.com/lajczik/lagfixer-folia) · [Official Paper](https://github.com/lajczik/lagfixer) |
 | MimiVouchers | third-party | planned | No | pending official source verification |
 | P2PSmokeTest | custom-public | planned | No | pending official source verification |
 | PetKuEngSus | upstream-fork | experimental | No | [Code](https://github.com/CyoriaSMP-Team/PetKuEngSus/tree/folia/1.21.11) |

@@ -1,11 +1,11 @@
 {
   "name": "ItemTag",
   "slug": "itemtag",
-  "type": "upstream-fork",
-  "state": "experimental",
+  "type": "official-folia",
+  "state": "active",
   "installed_on_folia": true,
-  "source": "https://github.com/CyoriaSMP-Team/ItemTag-Folia",
-  "target": "Folia 1.21.11",
+  "source": "https://modrinth.com/plugin/itemtag/version/4.0.1",
+  "target": "Folia 1.21.11 with ItemEdit 4.0.0",
   "build_proves_folia_safety": false,
-  "notes": "The original ItemTag 3.7.7 disabled itself on Folia 1.21.11. CI artifact itemtag-folia-development-12 (SHA-256 22cb926d56049f251547d8f552f920bd89964b24214c473acd3f3c6afb0467a5) is active with folia-supported metadata and logged a successful startup on Folia 1.21.11. The original JAR is retained for rollback. No player or multi-region behavior has been tested; the port remains experimental."
+  "notes": "Official ItemTag 4.0.1 (Folia loader, built against ItemEdit 4.0.0) replaced the CyoriaSMP-Team/ItemTag-Folia 3.7.7 port on 2026-11-24. The 3.7.7 fork is de-scoped from active maintenance and must not be deployed with ItemEdit 4.x. Keep the fork, tags, and release artifacts for audit/rollback; do not delete them. Official plugin startup was verified live on Folia 1.21.11; player/gameplay behavior beyond the recorded startup check is not claimed."
 }

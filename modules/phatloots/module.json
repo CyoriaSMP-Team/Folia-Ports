@@ -2,10 +2,11 @@
   "name": "PhatLoots",
   "slug": "phatloots",
   "type": "third-party",
-  "state": "planned",
+  "state": "blocked",
   "installed_on_folia": false,
   "source": "pending official source verification",
   "target": "Folia 1.21.11",
   "build_proves_folia_safety": false,
-  "notes": "Folia support not declared"
+  "notes": "Private experimental binary archive only; source is not stored as a complete reproducible tree and attribution/redistribution rights are not verified. Target Folia 1.21.11 / Java 25. Build: PhatLoots-5.6.7-CyoriaFolia.jar; tag: v5.6.7-cyoriafolia.1; SHA-256: 16dd2b7e6943b49eea3ac3b46530ff55a628d9fc763bc8ad1553f934d850337d. Multiple class-level binary changes; startup smoke only; gameplay/multi-region loot flow remains unverified. Do not publish or rebuild/distribute until source and license review is complete.",
+  "catalog_display": "[Private archive status](https://github.com/CyoriaSMP-Team/PhatLoots-Folia/blob/main/FOLIA_PORT_STATUS.md)"
 }

@@ -1,11 +1,12 @@
 {
   "name": "LagFixer",
   "slug": "lagfixer",
-  "type": "third-party",
-  "state": "planned",
+  "type": "official-folia",
+  "state": "replaced",
   "installed_on_folia": false,
-  "source": "pending official source verification",
-  "target": "Folia 1.21.11",
+  "source": "https://github.com/lajczik/lagfixer-folia",
+  "target": "Folia 1.20–26.3 (Java 21); official Paper companion 1.13.2–26.3 (Java 21+)",
   "build_proves_folia_safety": false,
-  "notes": "Folia support not declared"
+  "notes": "The CyoriaSMP-Team/LagFixer-Folia fork is de-scoped: its main HEAD was exactly identical to the official upstream main HEAD at commit f0f356c91cbf262f1fd025ac7b3527a836e3db84, with no downstream commit delta. Official Folia README supports 1.20–26.3 on Java 21; the official companion Paper repo supports Bukkit/Spigot/Paper and hybrid Forge 1.13.2–26.3 on Java 21+. Keep the Cyoria fork and history for audit; do not delete it.",
+  "catalog_display": "[Official Folia](https://github.com/lajczik/lagfixer-folia) · [Official Paper](https://github.com/lajczik/lagfixer)"
 }

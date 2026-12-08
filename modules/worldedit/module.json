@@ -2,10 +2,11 @@
   "name": "WorldEdit",
   "slug": "worldedit",
   "type": "upstream-fork",
-  "state": "experimental",
+  "state": "replaced",
   "installed_on_folia": true,
   "source": "https://github.com/CyoriaSMP-Team/WorldEdit-Folia/releases/tag/v7.4.7-folia.1",
-  "target": "Folia 1.21.11",
+  "target": "Paper + Folia; upstream adapters 1.21.4, 1.21.5, 1.21.6, 1.21.9, 1.21.11, 26.1–26.3 (Java 25+)",
   "build_proves_folia_safety": false,
-  "notes": "Folia 1.21.11 build from commit 82b2e0aa00e5613a184724aede89a5b7af92089f. Exact CI asset SHA-256 617bd50076f31e8ae1b4000b155c9b89596864c307c123febf8ee7e5c447d73c matches the live JAR. Live startup and /we version responded on Folia 1.21.11 build 14; player navigation, teleport, and cross-region edits remain unverified."
+  "notes": "CyoriaSMP-Team/WorldEdit-Folia is de-scoped from active source-port maintenance on 2026-12-08. Official EngineHub/WorldEdit version/7.4.x declares folia-supported: true and api-version 1.21.4; its build targets Java 25 and includes adapters 1.21.4, 1.21.5, 1.21.6, 1.21.9, 1.21.11, 26.1, 26.2 and 26.3. The official and Cyoria fork FoliaExtentListener.java files have the same blob SHA 9e93845b3a995a0bc9f465287a5a9b058f43bfd7. The fork/upstream compare shows the fork's unique commits are workflow/CI files, not source-port changes. The historical Cyoria release remains recorded as installed; no server JAR was replaced. Preserve fork, branches, PRs and releases for audit; do not delete them.",
+  "catalog_display": "[Official upstream 7.4.x](https://github.com/EngineHub/WorldEdit/tree/version/7.4.x) · [Historical Cyoria prerelease](https://github.com/CyoriaSMP-Team/WorldEdit-Folia/releases/tag/v7.4.7-folia.1)"
 }

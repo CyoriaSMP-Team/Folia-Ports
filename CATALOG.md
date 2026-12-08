@@ -35,7 +35,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | InteractiveChat | third-party | blocked | Yes | pending official source verification |
 | InteractiveChatDiscordSrvAddon | third-party | active | Yes | Local Cyoria CMI fork; `ImageDirectory` moved to `plugins/InteractiveChatDiscordSrvAddon/cyoria-images` (outside the wiped `cache/`) 2026-11-24 |
 | ItemEdit | third-party | active | Yes | pending official source verification |
-| ItemTag | official-folia | active | Yes | Official [ItemTag 4.0.1](https://modrinth.com/plugin/itemtag/version/4.0.1) (Folia, ItemEdit 4.0.0); replaced the 3.7.7 fork on 2026-11-24 |
+| ItemTag | official-folia | de-scoped | Yes | Official ItemTag 4.0.1 covers Folia and supersedes the 3.7.7 port; audit below |
 | Kalo | third-party | active | Yes | pending official source verification |
 | LuckPerms | third-party | active | Yes | pending official source verification |
 | MiniMOTD | third-party | active | Yes | pending official source verification |
@@ -128,3 +128,16 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 - When `folia-supported` is absent, do not flip the flag without auditing region/entity schedulers, other thread access and shared data.
 - GitHub Actions builds development artifacts but does not deploy to the live server.
 - Record failures even if the plugin advertises Folia support.
+
+
+## De-scoped / retired ports (audit; repositories retained)
+
+### ItemTag-Folia
+
+- **Decision:** De-scoped from active port maintenance on 2026-12-09. Keep the repository, branches, PRs, tags, releases, and source intact; do not delete or rewrite history.
+- **Cyoria repository:** https://github.com/CyoriaSMP-Team/ItemTag-Folia
+- **Official upstream project:** https://modrinth.com/plugin/itemtag
+- **Official implementation evidence:** ItemTag 4.0.1, Modrinth version ID `uydXFzhP`, https://modrinth.com/plugin/itemtag/version/4.0.1. The publisher's release metadata explicitly lists **Folia** and Minecraft **1.21.4–1.21.11** plus **26.1, 26.2, and 26.3**. The port's own `FOLIA_PORT_STATUS.md` records that upstream 4.0.1 is built against ItemEdit 4.0.0 and has replaced the 3.7.7 fork on the live server.
+- **Parity rationale:** The fork was a compatibility port of ItemTag 3.7.7. The official 4.0.1 release is now the supported Folia implementation and resolves the ItemEdit 4.0.0 incompatibility that caused the old fork to fail on enable. No further duplicate porting of ItemTag 3.7.7 is warranted.
+- **Compatibility scope evidenced:** Folia, Minecraft 1.21.4–1.21.11 and 26.1–26.3. Do not infer Paper compatibility for every listed version from this Folia-only metadata; use the official release's per-platform metadata when selecting a server artifact.
+- **Runtime evidence recorded by the project:** Cyoria's 2026-11-24 status entry records official ItemTag 4.0.1 enabled in 41 ms with no ItemTag enable errors. This is startup evidence, not a claim of exhaustive gameplay or multi-region functional coverage.

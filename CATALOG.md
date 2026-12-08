@@ -81,7 +81,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | BannerMOTDplus | third-party | blocked | No | [Code](https://modrinth.com/plugin/bannermotd) |
 | bosssummoner | third-party | planned | No | pending official source verification |
 | ChatColor2 | third-party | planned | No | pending official source verification |
-| ChatGames | third-party | planned | No | pending official source verification |
+| ChatGames | official-folia | replaced | No | [Official upstream Folia module](https://github.com/RareHyperIonYT/ChatGames/tree/master/folia) · [Historical Cyoria fork](https://github.com/CyoriaSMP-Team/ChatGames-Folia) |
 | CyoriaAuthEyeLab | custom-public | planned | No | pending official source verification |
 | CyoriaCycRuntime | custom-public | planned | No | pending official source verification |
 | CyoriaStatusEmbed | custom-public | planned | No | pending official source verification |

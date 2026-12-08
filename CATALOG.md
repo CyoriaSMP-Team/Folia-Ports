@@ -119,7 +119,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | VirtualStorage | third-party | planned | No | pending official source verification |
 | WorldGuardExtraFlags | third-party | planned | No | pending official source verification |
 
-**Tracked modules: 114. Plugin JARs present: 73. Experimental/blocked: 17.**
+**Tracked modules: 114. Plugin JARs present: 73. Experimental/blocked: 16.**
 
 ### Rules
 - Prefer verified official Folia releases and retain original license/credits.

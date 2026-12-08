@@ -55,7 +55,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | PlayerWarps | third-party | active | Yes | pending official source verification |
 | PlugManX | third-party | active | Yes | pending official source verification |
 | ProtectionStones | upstream-fork | experimental | Yes | [Release](https://github.com/CyoriaSMP-Team/ProtectionStones-Folia/releases/tag/v2.10.7-folia.1) |
-| ProtocolLib | official-folia | active | Yes | [Code](https://github.com/CyoriaSMP-Team/ProtocolLib-Folia/tree/folia/1.21.11) |
+| ProtocolLib | official-folia | active | Yes | [Official ProtocolLib Spigot source](https://github.com/dmulloy2/ProtocolLib/tree/master/spigot) · [Historical Cyoria fork](https://github.com/CyoriaSMP-Team/ProtocolLib-Folia/tree/folia/1.21.11) |
 | PvPManager | third-party | active | Yes | pending official source verification |
 | QSFindItemAddOn | third-party | active | Yes | pending official source verification |
 | QuickShop-Hikari | third-party | active | Yes | pending official source verification |

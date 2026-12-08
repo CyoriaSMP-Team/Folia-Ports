@@ -2,10 +2,11 @@
   "name": "DeluxeTags",
   "slug": "deluxetags",
   "type": "third-party",
-  "state": "planned",
+  "state": "blocked",
   "installed_on_folia": false,
   "source": "pending official source verification",
   "target": "Folia 1.21.11",
   "build_proves_folia_safety": false,
-  "notes": "Folia support not declared"
+  "notes": "Private experimental binary archive only; source is not stored as a complete reproducible tree and attribution/redistribution rights are not verified. Target Folia 1.21.11 / Java 25. Build: DeluxeTags-1.10.1-CyoriaFolia.jar; tag: v1.10.1-cyoriafolia.1; SHA-256: a743f25d72caaa3bd6e4f1ad0d92d7692eec878269a6f46632d4fe660bb8f850. Custom local tag plugin port with Folia descriptor; tag GUI and permissions with real players remain unverified. Do not publish or rebuild/distribute until source and license review is complete.",
+  "catalog_display": "[Private archive status](https://github.com/CyoriaSMP-Team/DeluxeTags-Folia/blob/main/FOLIA_PORT_STATUS.md)"
 }

@@ -35,7 +35,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | InteractiveChat | third-party | blocked | Yes | pending official source verification |
 | InteractiveChatDiscordSrvAddon | third-party | active | Yes | Local Cyoria CMI fork; `ImageDirectory` moved to `plugins/InteractiveChatDiscordSrvAddon/cyoria-images` (outside the wiped `cache/`) 2026-11-24 |
 | ItemEdit | third-party | active | Yes | pending official source verification |
-| ItemTag | official-folia | de-scoped | Yes | Official ItemTag 4.0.1 covers Folia and supersedes the 3.7.7 port; audit below |
+| ItemTag | official-folia | active | Yes | Official [ItemTag 4.0.1](https://modrinth.com/plugin/itemtag/version/4.0.1) (Folia, ItemEdit 4.0.0); replaced the 3.7.7 fork on 2026-11-24 |
 | Kalo | third-party | active | Yes | pending official source verification |
 | LuckPerms | third-party | active | Yes | pending official source verification |
 | MiniMOTD | third-party | active | Yes | pending official source verification |
@@ -73,7 +73,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | VoidGen | third-party | active | Yes | pending official source verification |
 | VotifierPlus | third-party | active | Yes | pending official source verification |
 | VotingPlugin | third-party | active | Yes | pending official source verification |
-| WorldEdit | official-folia | de-scoped | Yes | Official EngineHub 7.4.6 covers Paper/Folia and the same 1.21.4–26.3 adapter line; audit below |
+| WorldEdit | upstream-fork | experimental | Yes | [Release](https://github.com/CyoriaSMP-Team/WorldEdit-Folia/releases/tag/v7.4.7-folia.1) |
 | WorldGuard | upstream-fork | experimental | Yes | [Release](https://github.com/CyoriaSMP-Team/WorldGuard-Folia/releases/tag/v7.0.17-folia.1) |
 | zAuctionHouse | third-party | active | Yes | pending official source verification |
 | zMenu | third-party | active | Yes | pending official source verification |
@@ -128,27 +128,3 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 - When `folia-supported` is absent, do not flip the flag without auditing region/entity schedulers, other thread access and shared data.
 - GitHub Actions builds development artifacts but does not deploy to the live server.
 - Record failures even if the plugin advertises Folia support.
-
-
-### WorldEdit-Folia
-
-- **Decision:** De-scoped from active Folia port maintenance on 2026-12-09. Preserve all repository branches, PRs, tags, releases, workflows, and source; no deletion or history rewrite.
-- **Cyoria repository:** https://github.com/CyoriaSMP-Team/WorldEdit-Folia
-- **Official upstream:** https://github.com/EngineHub/WorldEdit — branch `version/7.4.x`; official release **7.4.6** (2026-10-15).
-- **Official implementation evidence:** https://modrinth.com/plugin/worldedit/version/YFnqiUlL and https://hangar.papermc.io/EngineHub/WorldEdit/versions/7.4.6. Official metadata lists Paper and Folia and Minecraft **1.21.4–1.21.11, 26.1.x, 26.2, 26.3**. The upstream changelog records Folia teleport compatibility fixes in 7.4.6 and Folia detection improvements in 7.4.5.
-- **Fork parity evidence:** Cyoria [PR #12](https://github.com/CyoriaSMP-Team/WorldEdit-Folia/pull/12) records upstream commit `484a269f515983d58039289f6a05f0adc6472f47`, confirms all eight upstream Bukkit adapters are retained, Java 25 baseline is preserved, and says the modern branch's nine fork-only commits were workflow-only. It also notes that the official source already contains the same `FoliaExtentListener` as the modern fork branch.
-- **Parity rationale:** The official release now ships the same Bukkit implementation for Paper and Folia across the complete version adapter set maintained by the modern branch. The repository's remaining changes are legacy branch history and validation automation, not a distinct implementation that needs continued duplicate porting.
-- **Compatibility scope evidenced:** Paper + Folia; Minecraft 1.21.4, 1.21.5, 1.21.6, 1.21.9, 1.21.11, 26.1, 26.2, 26.3; Java 25 build baseline. Do not infer Java 21 support for the 7.4.x line.
-- **Limitations:** Official release metadata and upstream code parity establish the upstream port, but do not prove every editing operation is functionally safe on Folia. Continue using official EngineHub releases and report upstream defects to EngineHub; do not continue a duplicate port. Legacy `folia/1.21.11` PRs/branches remain intact for audit only.
-
-## De-scoped / retired ports (audit; repositories retained)
-
-### ItemTag-Folia
-
-- **Decision:** De-scoped from active port maintenance on 2026-12-09. Keep the repository, branches, PRs, tags, releases, and source intact; do not delete or rewrite history.
-- **Cyoria repository:** https://github.com/CyoriaSMP-Team/ItemTag-Folia
-- **Official upstream project:** https://modrinth.com/plugin/itemtag
-- **Official implementation evidence:** ItemTag 4.0.1, Modrinth version ID `uydXFzhP`, https://modrinth.com/plugin/itemtag/version/4.0.1. The publisher's release metadata explicitly lists **Folia** and Minecraft **1.21.4–1.21.11** plus **26.1, 26.2, and 26.3**. The port's own `FOLIA_PORT_STATUS.md` records that upstream 4.0.1 is built against ItemEdit 4.0.0 and has replaced the 3.7.7 fork on the live server.
-- **Parity rationale:** The fork was a compatibility port of ItemTag 3.7.7. The official 4.0.1 release is now the supported Folia implementation and resolves the ItemEdit 4.0.0 incompatibility that caused the old fork to fail on enable. No further duplicate porting of ItemTag 3.7.7 is warranted.
-- **Compatibility scope evidenced:** Folia, Minecraft 1.21.4–1.21.11 and 26.1–26.3. Do not infer Paper compatibility for every listed version from this Folia-only metadata; use the official release's per-platform metadata when selecting a server artifact.
-- **Runtime evidence recorded by the project:** Cyoria's 2026-11-24 status entry records official ItemTag 4.0.1 enabled in 41 ms with no ItemTag enable errors. This is startup evidence, not a claim of exhaustive gameplay or multi-region functional coverage.

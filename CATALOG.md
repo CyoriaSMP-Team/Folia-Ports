@@ -87,7 +87,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | CyoriaStatusEmbed | custom-public | planned | No | pending official source verification |
 | CyoriaTPA | custom-public | planned | No | pending official source verification |
 | DailyRewards | third-party | planned | No | pending official source verification |
-| DecentHolograms | upstream-fork | experimental | No | [Code](https://github.com/CyoriaSMP-Team/DecentHolograms-Folia) |
+| DecentHolograms | upstream-fork | replaced | No | [Official upstream main](https://github.com/DecentSoftware-eu/DecentHolograms) · [Historical Cyoria port](https://github.com/CyoriaSMP-Team/DecentHolograms-Folia) |
 | DeluxeMenus | upstream-fork | experimental | No | [Code](https://github.com/CyoriaSMP-Team/DeluxeMenus-Folia) |
 | DeluxeTags | third-party | planned | No | pending official source verification |
 | DiSky | third-party | planned | No | pending official source verification |
@@ -119,7 +119,7 @@ This registry is not a claim that every listed plugin is safe. **Runtime tests o
 | VirtualStorage | third-party | planned | No | pending official source verification |
 | WorldGuardExtraFlags | third-party | planned | No | pending official source verification |
 
-**Tracked modules: 114. Plugin JARs present: 73. Experimental/blocked: 15.**
+**Tracked modules: 114. Plugin JARs present: 73. Experimental/blocked: 14.**
 
 ### Rules
 - Prefer verified official Folia releases and retain original license/credits.
